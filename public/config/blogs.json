@@ -160,12 +160,12 @@
         "id": "blog-4306d8ec0b6d",
         "slugs": [
           {
-            "slug": "alive-or-forgotten",
-            "isActive": true
+            "isActive": true,
+            "slug": "alive-or-forgotten"
           }
         ],
         "title": "Alive or Forgotten",
-        "summary": "That is what I wrote in my diary in answer to the question, \"What do you want to become when you're older?\" Not famous. Not successful. Not happy. Not loved. Either Alive, or Forgotten.",
+        "summary": "That is what I wrote in my diary in answer to the question, \"What do you want to become when you're older?\" Not famous. Not successful. Not happy. Not loved. Either Alive, or Forgotten. I was thirteen.",
         "date": "2026-11-29",
         "categories": [
           "Thoughts"
