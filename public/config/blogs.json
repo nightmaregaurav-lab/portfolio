@@ -180,8 +180,8 @@
         "id": "blog-14b20dc77579",
         "slugs": [
           {
-            "slug": "simple-school-another-unnecessary-experiment",
-            "isActive": true
+            "isActive": true,
+            "slug": "simple-school-another-unnecessary-experiment"
           }
         ],
         "title": "Simple School: Another Unnecessary Experiment",
