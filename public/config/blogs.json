@@ -175,6 +175,30 @@
         ],
         "accentColor": "#F59E0B",
         "coverImage": ""
+      },
+      {
+        "id": "blog-14b20dc77579",
+        "slugs": [
+          {
+            "slug": "simple-school-another-unnecessary-experiment",
+            "isActive": true
+          }
+        ],
+        "title": "Simple School: Another Unnecessary Experiment",
+        "summary": "Power is addictive. I felt a little too powerful when I managed to build a personal portfolio CMS without actually having a backend. And that wasn't enough. I decided to push the idea one step further. And now, I've built a configurable school website that you can make your own for free.",
+        "date": "2026-12-01",
+        "categories": [
+          "Technical",
+          "Write ups",
+          "Project"
+        ],
+        "tags": [
+          "Write ups",
+          "Open Source Project",
+          "School Website CMS"
+        ],
+        "accentColor": "#06B6D4",
+        "coverImage": ""
       }
     ]
   }
