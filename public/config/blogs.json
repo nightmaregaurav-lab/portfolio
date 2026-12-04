@@ -199,6 +199,28 @@
         ],
         "accentColor": "#06B6D4",
         "coverImage": ""
+      },
+      {
+        "id": "blog-088e752b67b6",
+        "slugs": [
+          {
+            "slug": "the-love-we-almost-miss",
+            "isActive": true
+          }
+        ],
+        "title": "The Love We Almost Miss",
+        "summary": "Sometimes, two people can be looking for the same kind of love, yet never find their way to each other. Not because they aren't right for one another, but because neither believes they could be what the other deserves.",
+        "date": "2026-12-04",
+        "categories": [
+          "Thoughts",
+          "Quote Review"
+        ],
+        "tags": [
+          "Penned by Gaurav",
+          "Quote Review"
+        ],
+        "accentColor": "#3B82F6",
+        "coverImage": ""
       }
     ]
   }
