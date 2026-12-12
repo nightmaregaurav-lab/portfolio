@@ -55,6 +55,7 @@ import {
   schema as TestimonialsConfigurationSchema,
 } from "@/configuration/testimonials";
 import { useGitHubPatAuth } from "@/hooks/useGitHubPatAuth";
+import { ChildLockActiveError } from "@/lib/childLock";
 import { getGitHubFileContent, uploadGitHubFiles } from "@/lib/gitHub";
 import { serializeConfiguration } from "@/migrations/configurationVersions";
 
@@ -170,6 +171,11 @@ export function useConfig<T extends Identifier>(
       toast.success(`Config saved successfully: ${configIdentifier}`);
     },
     onError: async (error) => {
+      if (error instanceof ChildLockActiveError) {
+        toast.error(error.message);
+        return;
+      }
+
       const errorMessage =
         error instanceof Error
           ? error.message
