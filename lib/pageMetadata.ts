@@ -1,5 +1,21 @@
 import type { Metadata } from "next";
-import { CoreConfig, NavigationConfig } from "@/configuration";
+import {
+  BlogsConfig,
+  CoreConfig,
+  GalleryConfig,
+  NavigationConfig,
+  ProjectsConfig,
+} from "@/configuration";
+import { getActiveSlug } from "@/lib/slugs";
+
+const SLUGS_BY_ROUTE: Record<
+  string,
+  { slugs: { slug: string; isActive: boolean }[] }[]
+> = {
+  blogs: BlogsConfig.posts,
+  gallery: GalleryConfig.categories,
+  projects: ProjectsConfig.projects,
+};
 
 export function getSiteName() {
   return (
@@ -54,7 +70,24 @@ export function getCanonicalUrl(path: string) {
   const siteUrl = getSiteUrl();
   if (!siteUrl) return undefined;
 
-  return new URL(path.replace(/^\/+/, ""), siteUrl).toString();
+  const segments = path.split("/").filter(Boolean);
+  const route = segments[0];
+  const slug = segments[1];
+
+  if (route && slug) {
+    const entities = SLUGS_BY_ROUTE[route];
+    const entity = entities?.find((item) =>
+      item.slugs.some((itemSlug) => itemSlug.slug === slug),
+    );
+    const activeSlug = entity ? getActiveSlug(entity.slugs) : undefined;
+
+    if (activeSlug) {
+      segments[1] = activeSlug;
+    }
+  }
+
+  const canonicalPath = `/${segments.join("/")}${path.endsWith("/") ? "/" : ""}`;
+  return new URL(canonicalPath.replace(/^\/+/, ""), siteUrl).toString();
 }
 
 export function getAbsoluteUrl(pathOrUrl: string) {
