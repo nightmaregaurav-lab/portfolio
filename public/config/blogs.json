@@ -204,8 +204,8 @@
         "id": "blog-088e752b67b6",
         "slugs": [
           {
-            "slug": "the-love-we-almost-miss",
-            "isActive": true
+            "isActive": true,
+            "slug": "the-love-we-almost-miss"
           }
         ],
         "title": "The Love We Almost Miss",
@@ -220,6 +220,29 @@
           "Quote Review"
         ],
         "accentColor": "#3B82F6",
+        "coverImage": ""
+      },
+      {
+        "id": "blog-a895a256d88e",
+        "slugs": [
+          {
+            "slug": "puppet-turning-mouse-and-keyboard-activity-into-human-readable-scripts",
+            "isActive": true
+          }
+        ],
+        "title": "Puppet: Turning Mouse and Keyboard Activity into Human-Readable Scripts",
+        "summary": "I wanted to turn human input into a script. This is what I ended up building.",
+        "date": "2026-12-18",
+        "categories": [
+          "Technical",
+          "Write ups",
+          "Project"
+        ],
+        "tags": [
+          "Open Source Project",
+          "Write ups"
+        ],
+        "accentColor": "#84CC16",
         "coverImage": ""
       }
     ]
