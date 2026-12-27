@@ -226,8 +226,8 @@
         "id": "blog-a895a256d88e",
         "slugs": [
           {
-            "slug": "puppet-turning-mouse-and-keyboard-activity-into-human-readable-scripts",
-            "isActive": true
+            "isActive": true,
+            "slug": "puppet-turning-mouse-and-keyboard-activity-into-human-readable-scripts"
           }
         ],
         "title": "Puppet: Turning Mouse and Keyboard Activity into Human-Readable Scripts",
@@ -243,6 +243,26 @@
           "Write ups"
         ],
         "accentColor": "#84CC16",
+        "coverImage": ""
+      },
+      {
+        "id": "blog-acc6c7886102",
+        "slugs": [
+          {
+            "slug": "a-heart-full-of-love-and-pants-full-of-paw-prints",
+            "isActive": true
+          }
+        ],
+        "title": "A Heart Full of Love and Pants Full of Paw Prints",
+        "summary": "Sometimes all you need is a little paw to hold and someone who doesn't need to know why you needed them in the first place.",
+        "date": "2026-12-20",
+        "categories": [
+          "Thoughts"
+        ],
+        "tags": [
+          "Penned by Gaurav"
+        ],
+        "accentColor": "#EF4444",
         "coverImage": ""
       }
     ]
