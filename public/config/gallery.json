@@ -101,6 +101,17 @@
         ],
         "coverImage": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/2022-11-2-22-32-15-N5sAZ55Ayz-1667389723777.jpeg",
         "description": "<p>A collection of memories from my days at Mechi Multiple Campus. The campus, familiar places, everyday moments, and little glimpses of a chapter that played an important part in my academic journey.</p>"
+      },
+      {
+        "name": "Community Dog Welfare Center",
+        "slugs": [
+          {
+            "slug": "community-dog-welfare-center",
+            "isActive": true
+          }
+        ],
+        "coverImage": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0044.jpg",
+        "description": ""
       }
     ],
     "photos": [
@@ -354,6 +365,71 @@
         "categories": [
           "Nepal",
           "The Himalayas"
+        ]
+      },
+      {
+        "id": "photo-54def1eab78f",
+        "url": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0030.jpg",
+        "title": "All so excited for the hike",
+        "caption": "All so excited for the hike",
+        "categories": [
+          "Community Dog Welfare Center",
+          "Furry Friends",
+          "Tekkon"
+        ]
+      },
+      {
+        "id": "photo-439e53b83fc1",
+        "url": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0035.jpg",
+        "title": "Walking the dogs... or... them walking us...",
+        "caption": "Walking the dogs... or... them walking us...",
+        "categories": [
+          "Community Dog Welfare Center",
+          "Tekkon"
+        ]
+      },
+      {
+        "id": "photo-ac601af2fefb",
+        "url": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0037.jpg",
+        "title": "Patrick loved the walk. Just not the altitude.",
+        "caption": "Patrick loved the walk. Just not the altitude.",
+        "categories": [
+          "Community Dog Welfare Center",
+          "Tekkon",
+          "Furry Friends"
+        ]
+      },
+      {
+        "id": "photo-a0a3e55cbeb2",
+        "url": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0044.jpg",
+        "title": "Having two needy kids is hard eh!",
+        "caption": "Having two needy kids is hard eh!",
+        "categories": [
+          "Community Dog Welfare Center",
+          "Tekkon",
+          "Furry Friends"
+        ]
+      },
+      {
+        "id": "photo-ca5a8cb9ad15",
+        "url": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0065.jpg",
+        "title": "Excuse me sir, may I have a little pet please?",
+        "caption": "Excuse me sir, may I have a little pet please?",
+        "categories": [
+          "Community Dog Welfare Center",
+          "Tekkon",
+          "Furry Friends"
+        ]
+      },
+      {
+        "id": "photo-ee287391cbb6",
+        "url": "https://raw.githubusercontent.com/nightmaregaurav-lab/portfolio/main/public/uploads/IMG-20261219-WA0054.jpg",
+        "title": "And a groupie!",
+        "caption": "And a groupie!",
+        "categories": [
+          "Community Dog Welfare Center",
+          "Tekkon",
+          "Furry Friends"
         ]
       }
     ]
